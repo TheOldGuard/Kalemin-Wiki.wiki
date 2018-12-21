@@ -1,0 +1,1 @@
+Azre is the goddess of arcane magic and mysteries. The Mystery (the source of arcane magic in Kalemin) was created by Azre, and she maintains it. She loves riddles.
