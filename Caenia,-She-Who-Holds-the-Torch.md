@@ -4,4 +4,4 @@ _(pronounced See-nee-a)_
 
 Goddess of the sun and life. She is believed by many to have given birth to the first mortals to walk Kalemin. However, according to other conflicting legends, the first mortals were halflings, who sprung forth from nowhere.
 
-Regardless of which of these is true, she is revered for bringing forth each sunrise, and bringing forth the gift of fire.
+Regardless of which of these is true, she is revered for bringing forth each sunrise, and handing down the gift of fire.
