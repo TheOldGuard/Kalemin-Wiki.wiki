@@ -1,1 +1,2 @@
-links to thing
+* [[The Chronicle|Home]]
+* [[The Gods|The-Gods]]
