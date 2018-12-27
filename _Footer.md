@@ -1,1 +1,1 @@
-_The Chronicle, 487th Edition, draft 42_
+<p style="text-align:right">_The Chronicle, 487th Edition, draft 42</p>
