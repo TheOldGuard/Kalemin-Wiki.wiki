@@ -1,5 +1,5 @@
 # The Chronicle
-### 487th Edition
+### 187th Edition
 
 You hold in your hand The Chronicle, the most complete body of knowledge in all of Kalemin.  It has been researched, groomed, and painstakingly transcribed by only the most trusted priests of [[Illdar]].  May it serve you well.
 
