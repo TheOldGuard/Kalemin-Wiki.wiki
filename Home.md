@@ -1,4 +1,9 @@
 ### The Gods of Kalemin
+
+Most of the leading churches in the world agree that The Mantle, the area containing Kalemin and its neighboring planes, was made by Kalemiel - Father of Gods. Legend states that he then created children, who then created the planes. Once he was satisfied with their growth, Kalemiel took his leave. The children he sired, and in some cases even their offspring, are our gods.
+
+This is by no means an exhaustive list, simply the most complete and accurate collection available.  Notable absences from this list include (but are not limited to) the gods of deep places, high peaks, and cold lands. We simply do not yet have a sufficient quantity of reliable sources, or sources which don't entirely contradict each other, to include them here at this time.
+
 * [[Azre, She Who Weaves the Mystery|Azre,-She-Who-Weaves-the-Mystery]]
 * [[Borosti, She Who Leads the Charge|Borosti,-She-Who-Leads-the-Charge]]
 * [[Caenia, She Who Holds the Torch|Caenia,-She-Who-Holds-the-Torch]]
