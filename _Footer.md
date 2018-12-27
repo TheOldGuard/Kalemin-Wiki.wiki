@@ -1,1 +1,1 @@
-<p style="text-align:right">_The Chronicle, 487th Edition, draft 42</p>
+<p align="right">The Chronicle, 487th Edition, draft 42</p>
