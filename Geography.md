@@ -16,7 +16,7 @@ When we refer to "nations," we refer to the lands which are recognized internati
 
 ## Non-National Territories
 
-Here you will find information regarding significant areas which are widely considered to be either ungoverned, lacking a single central government, or are considered to be "claimed" by a larger nation, but are are sufficiently removed and/or culturally different from the nation which holds claim to them to bear mentioning here as a distinct realm (as is the case with [[Thormur]], for example).*
+Here you will find information regarding significant areas which are widely considered to be either ungoverned, lacking a single central government, or are considered to be "claimed" by a larger nation, but are are sufficiently removed and/or culturally different from the nation which holds claim to them to bear mentioning here as a distinct realm (as is the case with [[Thormur]], for example).**
 
 * [[Thormur]]
 * [[Nideria]]
