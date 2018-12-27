@@ -6,6 +6,6 @@ Her temples are generally houses of court, where the highest priests preside ove
 
 In the most central temples, rather than a single High Judge, there are instead a high court of five judges. One serves as the Arbiter, who serves as the moderator of deliberations. The other four pair off, two arguing for one side of the case, two for the other side. After the Arbiter is satisfied that the arguments have been satisfactorily made, the sides switch. Following this, the Arbiter will call for a vote. The Arbiter will only vote in the event of a tie.
 
-It is rumored that there are some places in the world where priests of Ota who rise to the title of Judge or higher are ritually blinded. 
+It is rumored* that there are some places in the world where priests of Ota who rise to the title of Judge or higher are ritually blinded. 
 
-_(Chronicler's note: The truth or falsehood of such rumors is unknown to any degree of certainty. Further research is needed.)_
+_*(Chronicler's note: The truth or falsehood of such rumors is unknown to any degree of certainty. Further research is needed.)_
