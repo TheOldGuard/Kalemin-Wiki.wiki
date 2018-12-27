@@ -18,7 +18,9 @@ _(High Analyst's note: The tone of the latter bit of the above needs work. Be ac
 
 ## Non-National Territories
 
-Here you will find information regarding significant areas which are widely considered to be ungoverned, lack a single central government, or are considered to be "claimed" by a larger nation, but are not properly held by said nation. Many of these places are populated by peoples who are tribal, nomadic, or both, however this is not universally so. In other cases, they are sufficiently removed and/or culturally different from the nation which holds claim to them to bear mentioning here as a distinct realm (as is the case with [[Thormur]], for example).
+Here you will find information regarding significant areas which are widely considered to be either ungoverned, lacking a single central government, or are considered to be "claimed" by a larger nation, but are are sufficiently removed and/or culturally different from the nation which holds claim to them to bear mentioning here as a distinct realm (as is the case with [[Thormur]], for example).
+
+_(High Analyst's note: While I understand that you are not a native speaker of the common tongue, Akram, that does not excuse such a grammatical blunder as the travesty above. If you look carefully, you will realize that it is a single sentence containing no less than six clauses. Revise it immediately.)_
 
 * [[Thormur]]
 * [[Nideria]]
