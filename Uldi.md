@@ -3,4 +3,4 @@
 # Uldi
 ## _He Who Shows Mercy_
 
-Uldi, often depicted in a white robe, is the god of peace, mercy, and healing. His constellation is occasionally found near those of Borosti and Dagnir, where he is said to try and convince them to stop their endless war. Other times it is beside that of his wife Ota, petitioning mercy for the judged.
+Uldi, often depicted in a white robe, is the god of peace, mercy, and healing. His constellation is occasionally found near those of [[Borosti|Borosti]] and [[Dagnir|Dagnir]], where he is said to try and convince them to stop their endless war. Other times it is beside that of his wife [[Ota|Ota]], petitioning mercy for the judged.

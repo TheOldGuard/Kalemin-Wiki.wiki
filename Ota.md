@@ -3,7 +3,7 @@
 # Ota
 ## _She Who Stands in Judgement_
 
-Ota, also known as She Who Stands in Judgement, is the goddess of justice and honesty. She has a calm temperament, and values order and truth in all things.
+Ota, also known as She Who Stands in Judgement, is the goddess of justice and honesty. She has a calm temperament, and values order and truth in all things. She is the wife of [[Uldi]] and mother of [[Borosti]] and [[Dagnir]]
 
 Her temples are generally houses of court, where the highest priests preside over trials and civil cases. There are also traveling judges known as Conciliators which visit the less populated areas, such as small villages. The clergy of Ota are known to possess the ability to discern truth from lies, and are sworn to tell no lies themselves.
 
