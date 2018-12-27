@@ -24,6 +24,6 @@ Here you will find information regarding significant areas which are widely cons
 * [[The Shielded Isle|Shielded-Isle]]
 * [[Eitrahel]]
 
-_*(High Analyst's note: The tone of the latter bit of the above needs work. Be accurate and concise, not apologetic.)_
+_*(High Analyst's note: The tone of the latter bit needs work. Be accurate and concise, not apologetic.)_
 
 _**(High Analyst's note: While I understand that you are not a native speaker of the common tongue, Akram, that does not excuse such a grammatical blunder as the travesty above. If you look carefully, you will realize that it is a single sentence containing no less than six clauses. Revise it immediately.)_
