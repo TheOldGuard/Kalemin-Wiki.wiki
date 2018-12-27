@@ -1,5 +1,8 @@
 ![Sigil of Hennus](https://s3.amazonaws.com/files.d20.io/images/22939206/DlpRI5qV2eWOJwpk_ym3vw/thumb.png?1473574798)
 
+# Hennus
+## _He Who Brings Rest_
+
 God of the moons, and of death.
 
 His most prolific priesthood is only ever seen wearing rough-spun gray robes, with a mask which covers the face entirely. This signifies the impersonal nature of death, which waits for us all. In most major cities, they are tasked with tending to the bodies of the dead and preparing funerary arrangements. In some societies, it is considered the most foul luck for anyone other than a "graycloak" to touch a corpse.
