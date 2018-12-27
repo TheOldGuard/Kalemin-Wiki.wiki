@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Yagdul](https://s3.amazonaws.com/files.d20.io/images/22282203/3JZl6VsxFeGIWk6eJEZB4A/thumb.png?1471999865)
 
 # Yagdul

@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Steir](https://s3.amazonaws.com/files.d20.io/images/27285013/rghahEgGXJHkcePtx7cGeA/thumb.png?1484243343)
 
 # Steir

@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Korath](https://s3.amazonaws.com/files.d20.io/images/69803539/Povctcpr2bXTWUZQG2EtYA/thumb.png?1545863437)
 
 # Korath

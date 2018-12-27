@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Dagnir](https://s3.amazonaws.com/files.d20.io/images/22283898/-_OI1clguGOQhxHwuZM3JQ/thumb.png?1472003356)
 
 # Dagnir

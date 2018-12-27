@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Caenia](https://s3.amazonaws.com/files.d20.io/images/22939167/wGn0v1A1RGJ-szf-Bbc2Rg/thumb.png?1473574624)
 
 # Caenia

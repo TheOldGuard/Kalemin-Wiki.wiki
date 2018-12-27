@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Rozzoth](https://s3.amazonaws.com/files.d20.io/images/69803183/HjV_ZgZcerNtUIspl-7gtw/thumb.png?1545863235)
 
 # Rozzoth

@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Ota](https://s3.amazonaws.com/files.d20.io/images/22273655/WwtyPATirzblI_rfEBg1dg/thumb.png?1471983373)
 
 # Ota

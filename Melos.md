@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Melos](https://s3.amazonaws.com/files.d20.io/images/22936661/762xxr0EFHQaGkp6TepnHA/thumb.png?1473567796)
 
 # Melos

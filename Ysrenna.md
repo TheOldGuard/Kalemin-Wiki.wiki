@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Ysrenna](https://s3.amazonaws.com/files.d20.io/images/22273728/FUoPfAMpveuFhTh8V0m3tg/thumb.png?1471983510)
 
 # Ysrenna

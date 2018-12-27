@@ -1,4 +1,4 @@
-[[The Chronicle|Home]] > The Gods
+[[The Chronicle|Home]]
 
 ---------
 

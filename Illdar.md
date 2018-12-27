@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Illdar](https://s3.amazonaws.com/files.d20.io/images/22284500/3Vy02Fvqr_PNUFSpRMpKQw/thumb.png?1472004713)
 
 # Illdar

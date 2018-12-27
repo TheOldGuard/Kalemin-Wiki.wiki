@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Azre](https://s3.amazonaws.com/files.d20.io/images/22287087/9el1fq8YzOSOm8dFyvn50w/thumb.png?1472010538)
 
 # Azre

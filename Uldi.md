@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Uldi](https://s3.amazonaws.com/files.d20.io/images/22294401/GjrlN-UVvnXVHMgmTX4gkw/thumb.png?1472046895)
 
 # Uldi

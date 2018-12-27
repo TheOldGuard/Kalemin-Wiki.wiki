@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Borosti](https://s3.amazonaws.com/files.d20.io/images/22283305/BQ3nQVtA8bDnNKF6ZNAqOQ/thumb.png?1472001970)
 
 # Borosti

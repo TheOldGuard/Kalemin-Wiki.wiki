@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Shuluk](https://s3.amazonaws.com/files.d20.io/images/22282759/dzx2eJWOLbJjfUKRlbusgw/thumb.png?1472000910)
 
 # Shuluk

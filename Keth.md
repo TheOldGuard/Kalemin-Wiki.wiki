@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Keth](https://s3.amazonaws.com/files.d20.io/images/22936895/0kM0LkOO1kPuH4MLPcs3cA/thumb.png?1473568394)
 
 # Keth

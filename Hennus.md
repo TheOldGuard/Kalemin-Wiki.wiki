@@ -1,3 +1,6 @@
+[[The Chronicle|Home]] > [[The Gods|The-Gods]]
+
+---------
 ![Sigil of Hennus](https://s3.amazonaws.com/files.d20.io/images/22939206/DlpRI5qV2eWOJwpk_ym3vw/thumb.png?1473574798)
 
 # Hennus
