@@ -28,11 +28,13 @@ This is by no means an exhaustive list, simply the most complete and accurate co
 
 ### The Forgotten
 
-In the Age of Banishment, 12 gods waged war on the rest, seeking to conquer that which they had created together. They nearly succeeded. However, in the final battle, [[Borosti]] led a charge to push back the enemy and [[Dagnir]] held them off. [[Illdar]] and [[Azre]] together worked to banish them to the outer realms.
+In the Age of Banishment, a group of gods who became known as The Discordant Host waged war on the rest, seeking to conquer that which they had created together. They nearly succeeded. However, in the final battle, [[Borosti]] led a charge to push back the enemy and [[Dagnir]] held them off. [[Illdar]] and [[Azre]] together worked to banish them to the outer realms.
 
 Their constellations were erased from the sky, their power was broken in the inner planes, and their names slipped from the minds of Kalemin's many peoples.
 
 Once or twice each century, a bright red comet visits the skies of Kalemin. It is said that this comet, called The Second Sun due to its brightness, is one of The Forgotten, come to remind the mortals and gods alike that their rage still burns, and their vengeance will come with their return.
+
+Though many legends count the number of this Discordant Host at 12, there are sufficient historical sources which claim greater or fewer members as to cast this precise figure in doubt.
 
 Below is a list which, according to those who have come in contact with [[The Devils of Luthaan|The-Devils-of-Luthaan]], contains several of these Forgotten gods.
 
@@ -43,3 +45,5 @@ Below is a list which, according to those who have come in contact with [[The De
 * [[Rozzoth, She Who Forges the Chain|Rozzoth]]
 * [[Shuluk, She Who Calls the Sleepers|Shuluk]]
 * [[Yagdul, He Who Devours Hope|Yagdul]]
+
+(Chronicler's note: I appreciate the correction regarding the number of these "forgotten gods." It should always be made clear when information is of dubious reliability, and honestly who among us could possibly claim to know for certain that there were precisely a dozen members of this Discordant Host? Furthermore, where did this moniker originate? Please provide sources with your next draft so that I may review them.)
