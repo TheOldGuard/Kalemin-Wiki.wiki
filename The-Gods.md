@@ -36,6 +36,7 @@ Once or twice each century, a bright red comet visits the skies of Kalemin. It i
 
 Below is a list which, according to those who have come in contact with [[The Devils of Luthaan|The-Devils-of-Luthaan]], contains several of these Forgotten gods.
 
+* [[Arguzoth, He Who Creeps and Hunts|]]
 * [[Alzrius, He Who Stokes the Flames of Wrath|Alzrius]]
 * [[Hziol, He Who Slays Truth|Hziol]]
 * [[Korath, He Who Rides the Storm of Vengeance|Korath]]
